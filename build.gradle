@@ -5,7 +5,7 @@ version = '1.0.0'
 group = 'dev.basefinder'
 base { archivesName = 'basefinder' }
 repositories { mavenCentral(); maven { url = 'https://maven.fabricmc.net/' } }
-dependencies {
+dependencies {compileOnly 'org.lwjgl:lwjgl-glfw:3.3.3'
     minecraft 'com.mojang:minecraft:26.3'
     implementation 'net.fabricmc:fabric-loader:0.19.5'
     implementation 'net.fabricmc.fabric-api:fabric-api:0.170.0+26.3'
