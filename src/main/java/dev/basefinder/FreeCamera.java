@@ -2,7 +2,6 @@ package dev.basefinder;
 import org.lwjgl.glfw.GLFW;
 import net.minecraft.client.Minecraft;
 import net.minecraft.world.phys.Vec3;
-import org.lwjgl.glfw.GLFW;
 
 /** Camera position is independent of the player; arrow keys do not move the player. */
 public final class FreeCamera {
