@@ -2,6 +2,6 @@
   "required": true,
   "package": "dev.basefinder.mixin",
   "compatibilityLevel": "JAVA_25",
-  "client": ["CameraMixin"],
+ "client": [],
   "injectors": { "defaultRequire": 1 }
 }
