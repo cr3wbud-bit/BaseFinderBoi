@@ -1,5 +1,5 @@
 package dev.basefinder;
-
+import org.lwjgl.glfw.GLFW;
 import net.minecraft.client.Minecraft;
 import net.minecraft.world.phys.Vec3;
 import org.lwjgl.glfw.GLFW;
