@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "basefinder",
+  "version": "1.0.0",
+  "name": "BaseFinder",
+  "description": "Client-side block and suspected-base overlay with a toggle menu.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.basefinder.BaseFinder"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "26.3", "java": ">=25", "fabric-api": "*" }
+}
